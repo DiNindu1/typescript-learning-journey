@@ -22,8 +22,8 @@ This repository documents my journey of learning JavaScript and TypeScript from 
 
 ## Progress
 
-- [ ] JavaScript fundamentals
-- [ ] JavaScript functions and arrays
+- [x] JavaScript fundamentals
+- [ ] JavaScript loops, functions and arrays
 - [ ] JavaScript objects
 - [ ] TypeScript fundamentals
 - [ ] Intermediate TypeScript
