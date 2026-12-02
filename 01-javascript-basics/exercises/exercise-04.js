@@ -1,14 +1,6 @@
-const eligibleAge = 18;
 let isRegistered = true;
-let eligibleStudent = true;
+let age = 21;
 
-let age = 20;
-isRegistered = true;
+const eligilble = age >= 18 && isRegistered;
 
-if (isRegistered && age>=eligibleAge){
-    eligibleStudent = true;
-}else{
-    eligibleStudent = false;
-}
-
-console.log("Student Eligible for the Event: ", eligibleStudent);
+console.log(eligilble);
